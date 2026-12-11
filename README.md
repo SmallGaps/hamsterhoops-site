@@ -1,4 +1,4 @@
 # Moved
 
-This site now lives at https://smallgapsstudio.com/hamsterhoops/ and is edited in [SmallGaps/bluedreams-website](https://github.com/SmallGaps/bluedreams-website), folder `hamsterhoops/`.
+This site now lives at https://smallgapsstudio.com/hamsterhoops/. These old pages only forward there.
 The pages here only forward visitors to the new address.
